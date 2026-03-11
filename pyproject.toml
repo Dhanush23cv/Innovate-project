@@ -1,0 +1,17 @@
+[project]
+name = "real-time-plate-detection"
+version = "0.1.0"
+description = "Real-time license plate detection pipeline using YOLOv7."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+keywords = ["yolov7", "license plate", "detection", "computer vision"]
+authors = [ { name = "Dhanu" } ]
+
+[project.urls]
+"Homepage" = "https://github.com/your-user/RealTimePlateDetection"
+"Repository" = "https://github.com/your-user/RealTimePlateDetection"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"

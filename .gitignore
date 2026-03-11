@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Outputs
+runs/
+weights/
+*.pt
+
+# YOLO labels artifacts in data
+data/images/**/labels
+
+# IDE files
+.vscode/
+.idea/
+
